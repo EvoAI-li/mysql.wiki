@@ -15,9 +15,12 @@
 
 如：2、3、5、6、、7、8
 ![](http://a3.qpic.cn/psb?/V14EGSbs4eQiTA/EORWTyAOBCNFwtuj3RzBPjt**mTI2rMurfFAXemT9Dk!/b/dKcAAAAAAAAA&bo=.wBiAPsAYgAFACM!&rf=viewer_4)
+
 （1）二分查找平均次数 = (3+2+3+1+3+2)/6 = 2.3
+
 （2）顺序查找平均次数 = (1+2+3+4+5+6)/6 = 3
 而且随着数据量的怎么大，差距越来越大
+
 （3）平衡二叉查找树，平均查找次数 = (1+2+2+3+3+3)/6 = 2.3（平衡二叉查找树 是二分查找的一种算法实现）
 ![](http://a3.qpic.cn/psb?/V14EGSbs4eQiTA/3FJhucMreYTqjJPCE8Y.za.Z*VRZFsDi0ujUfhkLu9A!/b/dKoAAAAAAAAA&bo=kwE3AZMBNwEFACM!&rf=viewer_4)
 ----------
